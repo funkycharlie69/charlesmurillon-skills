@@ -10,7 +10,7 @@ How it works:
 
 1. It writes down who reads the page and the one question they need answered.
 2. It builds 3 rough layouts and keeps the one a stranger reads fastest.
-3. It runs 7 passes (unit, answer, coherence, reading, order, finish), each one checked by a fresh AI agent with zero context that has to find the answer.
+3. It runs 6 more passes (unit, answer, coherence, reading, order, finish), each one checked by a fresh AI agent with zero context that has to find the answer.
 4. It deletes anything that can go without losing the answer, and checks the layout on phone, tablet and desktop.
 
 It changes how the answer looks, never the answer itself. When the source data looks wrong, it tells you instead of fixing it quietly.
