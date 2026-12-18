@@ -1,17 +1,30 @@
 {
   "name": "charlesmurillon-skills",
-  "owner": { "name": "Charles Murillon" },
-  "metadata": { "description": "Charles Murillon's AI skills" },
+  "owner": {
+    "name": "Charles Murillon"
+  },
+  "metadata": {
+    "description": "Charles Murillon's AI skills"
+  },
   "plugins": [
     {
       "name": "charlesmurillon-skills",
       "source": "./",
-      "description": "anti-midwit: turns cluttered AI-made dashboards, reports and pages into something a human reads in 5 seconds.",
-      "version": "0.1.0",
-      "author": { "name": "Charles Murillon" },
+      "description": "anti-midwit: turns cluttered AI-made dashboards, reports and pages into something a human reads in 5 seconds. anti-slop-copy: stops copy in English, French or Portuguese from reading as AI-written.",
+      "version": "0.2.0",
+      "author": {
+        "name": "Charles Murillon"
+      },
       "license": "MIT",
       "homepage": "https://github.com/funkycharlie69/charlesmurillon-skills",
-      "keywords": ["skills", "dashboards", "data-visualization", "readability"]
+      "keywords": [
+        "skills",
+        "dashboards",
+        "data-visualization",
+        "readability",
+        "copywriting",
+        "ai-slop"
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Charles Murillon's AI skills
 
-Skills I use every day with AI agents. One for now.
+Skills I use every day with AI agents.
 
 ## anti-midwit
 
@@ -15,6 +15,23 @@ How it works:
 
 It changes how the answer looks, never the answer itself. When the source data looks wrong, it tells you instead of fixing it quietly.
 
+## anti-slop-copy
+
+Rules that stop copy written by an AI from reading like it. Covers English, French and European Portuguese, for ads, landing pages, emails, SMS, social posts and scripts.
+
+How it works:
+
+1. It collects the facts first (numbers, names, dates, prices). Readers drop AI copy when it is generic, so a line a competitor could paste unchanged gets rewritten.
+2. It drafts under hard rules: no em dashes, no "It's not X, it's Y", no "No fluff. Just results.", no "The result?" reveals, no moral at the end.
+3. It runs `scripts/slop_scan.py` on the draft. HIGH hits get fixed, MED hits get fixed or justified.
+4. It checks the result against a short list. French gets typography (non-breaking spaces, « guillemets ») and tu/vous checks. Portuguese gets a pass for Brazilian forms.
+
+The scanner also runs on its own:
+
+```
+python3 skills/anti-slop-copy/scripts/slop_scan.py draft.txt --lang en|fr|pt
+```
+
 ## Install
 
 Claude Code:
@@ -24,9 +41,9 @@ Claude Code:
 /plugin install charlesmurillon-skills@charlesmurillon-skills
 ```
 
-The skill then shows up as `charlesmurillon-skills:anti-midwit`. It triggers on its own when your agent builds or reviews something a person will read, or call it by name.
+The skills then show up as `charlesmurillon-skills:anti-midwit` and `charlesmurillon-skills:anti-slop-copy`. Each triggers on its own when your agent does that kind of work, or call it by name.
 
-Any other agent that reads `SKILL.md` files: copy the `skills/anti-midwit` folder into that agent's skills folder.
+Any other agent that reads `SKILL.md` files: copy a folder from `skills/` into that agent's skills folder.
 
 ## License
 
