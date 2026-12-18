@@ -32,6 +32,20 @@ The scanner also runs on its own:
 python3 skills/anti-slop-copy/scripts/slop_scan.py draft.txt --lang en|fr|pt
 ```
 
+## evidence-copywriting
+
+Rules for persuasive copy (ads, landing and product pages, emails, cold outbound, SEO, SMS), each tagged with how strong the evidence behind it is. They come from two research reports, included in `references/sources/` with their links: one on how people notice, understand, remember and trust a message, one on field data from Upworthy, Kohavi, Qubit, Baymard and NN/g.
+
+What it changes in practice:
+
+1. Angle, offer and proof come before wording. The agent writes 4 to 6 different angles before polishing one.
+2. Nothing gets invented. Missing reviews, numbers or deadlines are marked `[PROOF NEEDED]`.
+3. Popular claims that failed replication are banned: the 8-second attention span, the "buy button" in the brain, red buttons convert more.
+4. No A/B test on wording under about 100,000 monthly visitors. At a 2% conversion rate, seeing a 10% lift takes about 161,000 visitors.
+5. French copy gets its legal checks: discounts computed from the lowest price of the last 30 days, no fake countdowns.
+
+Use it with anti-slop-copy: this skill decides what to say, anti-slop-copy decides how it must not sound.
+
 ## Install
 
 Claude Code:
@@ -41,7 +55,7 @@ Claude Code:
 /plugin install charlesmurillon-skills@charlesmurillon-skills
 ```
 
-The skills then show up as `charlesmurillon-skills:anti-midwit` and `charlesmurillon-skills:anti-slop-copy`. Each triggers on its own when your agent does that kind of work, or call it by name.
+The skills then show up as `charlesmurillon-skills:anti-midwit`, `charlesmurillon-skills:anti-slop-copy` and `charlesmurillon-skills:evidence-copywriting`. Each triggers on its own when your agent does that kind of work, or call it by name.
 
 Any other agent that reads `SKILL.md` files: copy a folder from `skills/` into that agent's skills folder.
 

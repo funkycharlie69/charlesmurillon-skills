@@ -10,8 +10,8 @@
     {
       "name": "charlesmurillon-skills",
       "source": "./",
-      "description": "anti-midwit: turns cluttered AI-made dashboards, reports and pages into something a human reads in 5 seconds. anti-slop-copy: stops copy in English, French or Portuguese from reading as AI-written.",
-      "version": "0.2.0",
+      "description": "anti-midwit: turns cluttered AI-made dashboards, reports and pages into something a human reads in 5 seconds. anti-slop-copy: stops copy in English, French or Portuguese from reading as AI-written. evidence-copywriting: copy rules drawn from research on attention, memory and trust, plus large A/B test datasets.",
+      "version": "0.3.0",
       "author": {
         "name": "Charles Murillon"
       },
